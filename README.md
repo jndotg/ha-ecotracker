@@ -25,7 +25,7 @@ Requires Home Assistant 2026.11.0 or newer. Enable **Local HTTP Server** in the 
 1. In Home Assistant, go to **Settings > Marketplace > Add from link** and enter:
 
    ```
-   j-gaertig/ha-ecotracker
+   jndotg/ha-ecotracker
    ```
 
 2. Install the integration and restart Home Assistant.
